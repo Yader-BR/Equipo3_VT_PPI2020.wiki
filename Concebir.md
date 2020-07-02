@@ -15,6 +15,7 @@ El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia
 
 
 
+
 # Declaración de la situación del problema 
 
 Dado este aislamiento obligatorio se vienen presentando muchas situaciones de maltrato verbal entre las familias, incluso en algunos casos se han presentado maltrato físico, entre otros como: Violencia intrafamiliar,abuso sexual, riñas o peleas y maltrato infantil. Presentando en las familias mala convivencia, esta se viene viendo desde hace mucho tiempo pero este aislamiento a demostrado que estas situaciones se presentan con mucha mas frecuencia. Un estudio resiente hecho por Medicina Legal en el país, indico que en el primer trimestre de este año se han denunciado una cantidad de casos de violencia de **15.440**.
