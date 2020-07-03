@@ -90,3 +90,4 @@ Mis compañeros de grupo y yo tomamos 5 personas para hacerles una pequeña encu
 <td>Asesor de Velez</td>
 <td>Esteban Betancur Rúa</td>
 <td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañado desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día mas y eso puede ser una fuerte apoyo para estos proyectos en curso <td>
+<td>No seria mala idea poder llevar esta idea a los colegios donde también se ve muy frecuente los casos de bulllying </td>
