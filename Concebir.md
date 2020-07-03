@@ -3,18 +3,6 @@
 El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia En Familia, se pensó en este nombre ya que el proyecto va guiado de esto, se abreviaron las silabas ya que hay que pensar en ser diferentes a los demás y empezar a generar cambios. 
 
 
-# Diagrama de espina de pescado 
-
-
-**Rivalidades **
-  
-     `_Preferencias_`
-_______________________________________________________________________________________
-
-
-
-
-
 
 
 # Declaración de la situación del problema 
@@ -23,12 +11,10 @@ Dado este aislamiento obligatorio se vienen presentando muchas situaciones de ma
 
 En la  investigación realizada por el equipo se encontró que la violencia entre parejas es la mayor fuente de agresiones en el país ya que aumento en el trimestre de este año un **0.4%** y se reportan `_36_` casos mas que el año anterior, también se encontró que en lo que va del año van _`1.574`_ menores de edad que han sido victimas de la violencia intrafamiliar y en los adultos se encontró una cifra de `_493_` casos, un poco menos que el año anterior, para ser mas exactos `_19_` casos menos.
 
-# Visión 
-
-Es una plataforma dirigida para las familias,las cuales tienen dificultades en la convivencia, el nombre que se le otorgo a este proyecto es (**CEF**),es una pagina web de fácil acceso la cuan contendrá consejos,ideas,tips y motivaciones para aquellas personas interesadas en tener una mejor convivencia. En comparación a esperar a que las cosas vayan empeorando se puede dar el primer paso.Nuestra pagina web tendrá la visión de dar sugerencias y generar conciencia en algunas personas las cuales ven la vida con otro punto de vista muy distinto. Porque recuerda **El cambio inicia por tu Actitud**
 
 
 # Identificación de los Interesados 
+En una cahrala que tuve con mis compañeros de grupo encontramos cuales son las personas que usaran el sistema, las personas interesadas en el sistema y las entidades que puede llegar a utilizar el sistema 
 
 <table>
 <tr> 
@@ -51,5 +37,56 @@ Es una plataforma dirigida para las familias,las cuales tienen dificultades en l
     <td>Competencia</td>
     <td>La Policía </td>
 </tr>
+</table>
+
+# Visión 
+
+Es una plataforma dirigida para las familias,las cuales tienen dificultades en la convivencia, el nombre que se le otorgo a este proyecto es (**CEF**),es una pagina web de fácil acceso la cuan contendrá consejos,ideas,tips y motivaciones para aquellas personas interesadas en tener una mejor convivencia. En comparación a esperar a que las cosas vayan empeorando se puede dar el primer paso.Nuestra pagina web tendrá la visión de dar sugerencias y generar conciencia en algunas personas las cuales ven la vida con otro punto de vista muy distinto. Porque recuerda **El cambio inicia por tu Actitud**
 
 
+
+
+
+
+# Validación con 5 Usuarios 
+Mis compañeros de grupo y yo tomamos 5 personas para hacerles una pequeña encuesta sobre el proyecto que llevamos en curso y estas fueron sus respetas 
+<table>
+<tr> 
+   <td>Nombre Usuario</td>
+   <td>Cargo</td>
+   <td>Firma</td>
+   <td>¿Porque es importante y útil la idea del proyecto?</td>
+   <td> ¿Cual es su publico objetivo?</td>
+<tr>
+   <td> Patricia Elena Rúa Usuga</td>
+   <td> Madre de familia</td>
+    <td> Patricia Rúa Usuga</td>
+     <td>Pienso que es importante ya que se ve reflejado en el día a día las agresiones de un padre maltratar, de un padre o algunas veces una madre alcohólica, como también se pueden ver tíos o hermanos los cuales maltratan a sus hermanos o sobrinos sin sentido alguno.Creo que es una buena idea darle una luz de esperanza a aquellas personas necesitadas  </td>
+    <td> Yo pensaría utilizarlo mas que todo en los colegios ya que ahí es donde se pueden reflejar el maltrato de  los niños por parte de sus padre, hermanos o algún familiar </td>
+</tr>
+<tr>
+<td>Adrian Alonso Betancur Vazques</td>
+<td>Celador del edificio Aspen y Padre de familia</td>
+<td>Adrian Betancur</td>
+<td>Es una buena idea el proyecto que se esta realizando porque a sido muy frecuente ver como hay familias las cuales no manejan un buen ambiente familiar y como padre de familia pienso que lo mas importante en la familia es la convivencia </td>
+<td>Como dijo mi esposa lo utilizaría en los colegios </td>
+</tr> 
+<tr>  
+<td>Breiby Alexander Betancur Rúa </td>
+<td>Mecánico industrial</td>
+<td>Breiby Betancur R</td>
+<td>En mi opinión es una buena idea, pero tienes sus pro y sus contra, uno de sus pro es que es un proyecto innovador que busca generar cambio de la vida cotidiana y uno de sus contra es que como este puede que hayan muchos mas y es muy difícil cambiar la forma de pensar de esas personas por medio de una pagina web </td>
+<td>Yo lo utilizaría mucho en las comunas de escasos recueros ya que son las partes mas vulnerables  y expuestas a estos casos </td>
+</tr>
+<tr>
+<td>Diony Fernanda Betancur Rúa </td>
+<td>Trabajadora de  Terpel</td>
+<td>Fernanda Betancur</td>
+<td>Yo pienso que la idea no esta mal ,solo que si es un poco complicado generar cambio de manera espontanea pero si se le pone actitud se puede generar un buen proyecto, es muy buena la idea  ya que hoy en día es muy frecuente ver hombre mal tratadores o criados con una mentalidad machista y ya es justo que las cosas empiecen a cambiar y a darnos el respeto que todos nos merecemos </td>
+<td>Yo lo utilizaria en las comunas y en los colegios, también lo podría utilizar en personas de la calle y así rehabilitarlos o guiarlos por un buen camino del cambio  </td>
+</tr>
+<tr>
+<td>Anderson Esteban Betancur Rúa </td>
+<td>Asesor de Velez</td>
+<td>Esteban Betancur Rúa</td>
+<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañado desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día mas y eso puede ser una fuerte apoyo para estos proyectos en curso <td>
