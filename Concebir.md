@@ -6,9 +6,10 @@ El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia
 # Diagrama de espina de pescado 
 
 
-
-
-
+**Rivalidades **
+  
+     `_Preferencias_`
+_______________________________________________________________________________________
 
 
 
