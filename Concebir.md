@@ -2,6 +2,10 @@
 
 El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia En Familia, se pensó en este nombre ya que el proyecto va guiado de esto, se abreviaron las silabas ya que hay que pensar en ser diferentes a los demás y empezar a generar cambios. 
 
+# Diagrama de espina de pescado 
+https://i.picasion.com/pic90/438dcce56b067096ee132c6eeaf69a4a.gif
+
+
 
 
 
@@ -40,8 +44,17 @@ En una cahrala que tuve con mis compañeros de grupo encontramos cuales son las 
 </table>
 
 # Visión 
-
-Es una plataforma dirigida para las familias,las cuales tienen dificultades en la convivencia, el nombre que se le otorgo a este proyecto es (**CEF**),es una pagina web de fácil acceso la cuan contendrá consejos,ideas,tips y motivaciones para aquellas personas interesadas en tener una mejor convivencia. En comparación a esperar a que las cosas vayan empeorando se puede dar el primer paso.Nuestra pagina web tendrá la visión de dar sugerencias y generar conciencia en algunas personas las cuales ven la vida con otro punto de vista muy distinto. Porque recuerda **El cambio inicia por tu Actitud**
+<table>
+<tr>
+  <td>Visión</td>
+   <td>Alcance</td>
+    <td>Solución</td>
+</tr>
+<tr>
+<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás,también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal,físico o psicológico para que de eta forma se puede generar confianza en si misma y puede salir de aquellos malatos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familias  </td>
+<td>El alcance que le planteamos a nuestro proyecto es claro es, generar confianza y poder crear conciencia, poder generar cambios en la sociedad en la cual es muy recurrente ver u oír estos casos, hay que recordad que el desafió es grande y duro pero la ambición de nuevos cambios en la  sociedad es mucha ya que hay que saber que nosotros somos el futuro de una nueva sociedad  </td>
+<td>la solución aun se le esta planteando, pero ya tenemos las ideas claras de como queremos que sea nuestra pagina web, que llevara en si y como se puede manejar, también se ha tenido en cuenta la facilidad de acceso y que información llevara para aquellas personas interesadas en la información  </td>
+</table>
 
 
 
@@ -89,5 +102,6 @@ Mis compañeros de grupo y yo tomamos 5 personas para hacerles una pequeña encu
 <td>Anderson Esteban Betancur Rúa </td>
 <td>Asesor de Velez</td>
 <td>Esteban Betancur Rúa</td>
-<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañado desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día mas y eso puede ser una fuerte apoyo para estos proyectos en curso <td>
+<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañado desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día mas y eso puede ser una fuerte apoyo para estos proyectos en curso </td>
 <td>No seria mala idea poder llevar esta idea a los colegios donde también se ve muy frecuente los casos de bulllying </td>
+</table>
