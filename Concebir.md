@@ -18,7 +18,7 @@ En la  investigación realizada por el equipo se encontró que la violencia entr
 
 
 # Identificación de los Interesados 
-En una cahrala que tuve con mis compañeros de grupo encontramos cuales son las personas que usaran el sistema, las personas interesadas en el sistema y las entidades que puede llegar a utilizar el sistema 
+En una charla que tuve con mis compañeros de grupo, encontramos cuales son las personas que usaran el sistema, las personas interesadas en el sistema y las entidades que puede llegar a utilizar el sistema 
 
 <table>
 <tr> 
@@ -51,7 +51,7 @@ En una cahrala que tuve con mis compañeros de grupo encontramos cuales son las 
     <td>Solución</td>
 </tr>
 <tr>
-<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás,también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal,físico o psicológico para que de eta forma se puede generar confianza en si misma y puede salir de aquellos malatos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familias  </td>
+<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
 <td>El alcance que le planteamos a nuestro proyecto es claro es, generar confianza y poder crear conciencia, poder generar cambios en la sociedad en la cual es muy recurrente ver u oír estos casos, hay que recordad que el desafió es grande y duro pero la ambición de nuevos cambios en la  sociedad es mucha ya que hay que saber que nosotros somos el futuro de una nueva sociedad  </td>
 <td>la solución aun se le esta planteando, pero ya tenemos las ideas claras de como queremos que sea nuestra pagina web, que llevara en si y como se puede manejar, también se ha tenido en cuenta la facilidad de acceso y que información llevara para aquellas personas interesadas en la información  </td>
 </table>
@@ -88,20 +88,20 @@ Mis compañeros de grupo y yo tomamos 5 personas para hacerles una pequeña encu
 <td>Breiby Alexander Betancur Rúa </td>
 <td>Mecánico industrial</td>
 <td>Breiby Betancur R</td>
-<td>En mi opinión es una buena idea, pero tienes sus pro y sus contra, uno de sus pro es que es un proyecto innovador que busca generar cambio de la vida cotidiana y uno de sus contra es que como este puede que hayan muchos mas y es muy difícil cambiar la forma de pensar de esas personas por medio de una pagina web </td>
+<td>En mi opinión es una buena idea, pero tienes sus pro y sus contra, uno de sus pro es que es un proyecto innovador que busca generar cambio de la vida cotidiana y uno de sus contra es que como este puede que hayan muchos más y es muy difícil cambiar la forma de pensar de esas personas por medio de una pagina web </td>
 <td>Yo lo utilizaría mucho en las comunas de escasos recueros ya que son las partes mas vulnerables  y expuestas a estos casos </td>
 </tr>
 <tr>
 <td>Diony Fernanda Betancur Rúa </td>
 <td>Trabajadora de  Terpel</td>
 <td>Fernanda Betancur</td>
-<td>Yo pienso que la idea no esta mal ,solo que si es un poco complicado generar cambio de manera espontanea pero si se le pone actitud se puede generar un buen proyecto, es muy buena la idea  ya que hoy en día es muy frecuente ver hombre mal tratadores o criados con una mentalidad machista y ya es justo que las cosas empiecen a cambiar y a darnos el respeto que todos nos merecemos </td>
-<td>Yo lo utilizaria en las comunas y en los colegios, también lo podría utilizar en personas de la calle y así rehabilitarlos o guiarlos por un buen camino del cambio  </td>
+<td>Yo pienso que la idea no esta mal ,solo que si es un poco complicado generar cambio de manera espontanea pero si se le pone actitud se puede generar un buen proyecto, es muy buena la idea  ya que hoy en día es muy frecuente ver hombre mal-tratadores o criados con una mentalidad machista y ya es justo que las cosas empiecen a cambiar y a darnos el respeto que todos nos merecemos </td>
+<td>Yo lo utilizaría en las comunas y en los colegios, también lo podría utilizar en personas de la calle y así rehabilitarlos o guiarlos por un buen camino del cambio  </td>
 </tr>
 <tr>
 <td>Anderson Esteban Betancur Rúa </td>
 <td>Asesor de Velez</td>
 <td>Esteban Betancur Rúa</td>
-<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañado desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día mas y eso puede ser una fuerte apoyo para estos proyectos en curso </td>
-<td>No seria mala idea poder llevar esta idea a los colegios donde también se ve muy frecuente los casos de bulllying </td>
+<td>Para mi no es una mala idea, es una idea que puede generar cambio para bien ya que la próxima generación es la que puede empezar a generar cambios desde ya y no esperar que la vida sea rutinaria y que se vaya dañando desde ya. Pienso que tienen grades ventajas ya que la tecnología avanza cada día más y eso puede ser una fuerte apoyo para estos proyectos en curso </td>
+<td>No seria mala idea poder llevar esta idea a los colegios donde también se ve muy frecuente los casos de bullying </td>
 </table>
