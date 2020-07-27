@@ -3,11 +3,7 @@
 El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia En Familia, se pensó en este nombre ya que el proyecto va guiado de esto, se abreviaron las silabas ya que hay que pensar en ser diferentes a los demás y empezar a generar cambios. 
 
 # Diagrama de espina de pescado 
-https://i.picasion.com/pic90/438dcce56b067096ee132c6eeaf69a4a.gif
-
-
-
-
+![](https://i.picasion.com/pic90/438dcce56b067096ee132c6eeaf69a4a.gif)
 
 # Declaración de la situación del problema 
 
