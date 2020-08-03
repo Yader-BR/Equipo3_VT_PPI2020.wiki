@@ -1,5 +1,19 @@
 # Prototipo de baja fidelidad
 
+https://i.picasion.com/pic90/1b3efb6002acf6ad4badaff50046f740.gif
+
+https://i.picasion.com/pic90/c2a09ef9ee20433533816869ce7348fc.gif
+
+https://i.picasion.com/pic90/2367638b72abebfa89f9dbcb23c2abfa.gif
+
+https://i.picasion.com/pic90/86b7a0ada4c3fdc37cc63b7320448e70.gif
+
+https://i.picasion.com/pic90/7c368d1a6aa07279894b0a249b89aee9.gif
+
+https://i.picasion.com/pic90/90e4a4c0a8d11dfa3d0437c4e5e38de9.gif
+
+
+
 En las siguientes imágenes se presentara el prototipo de baja fidelidad que se tiene pensado para el proceso y el diseña de la pagina web CEF. 
 
 # Historia de usuarios 
