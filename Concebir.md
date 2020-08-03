@@ -42,10 +42,10 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 # Visión 
 <table>
 <tr>
-  <td>Visión</td>
+  <td colspan=4>Visión</td>
  
 </tr>
-<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
+<td colspan=4> Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
 
 <tr>
 <td>Interesados</td>
