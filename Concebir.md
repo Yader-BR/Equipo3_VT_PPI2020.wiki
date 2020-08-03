@@ -54,6 +54,7 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 <td>Beneficios</td>
 </tr>
 <tr>
+
 <td>
 1. Familias:Usuarios interesados en mejorar su convivencia y su ambiente familiar
 
@@ -84,10 +85,10 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 <td>
 1.Se tiene pensado ser un gran apoyo para aquellas personas que sientan que su ambiente familiar no es el correcto 
 
+
 2.No sera necesario ser mayor de edad para utilizar la pagina 
 
 3. Tendrá un fácil manejo y no sera difícil de comprender la información 
-
 
 4. Se podrá ingresar a la pagina desde cualquier dispositivo 
 </td>
