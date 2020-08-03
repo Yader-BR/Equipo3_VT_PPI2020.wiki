@@ -35,4 +35,14 @@ En una encuesta echa por mis compañeros yo a personas cercanas, se evidenciaron
 * Después de verificar que la pagina sera de ayuda, se incluiría en la pagina realizada por nosotros para que de esta forma el usuario pueda interactuar con ella 
 </td>
 </tr>
+<tr>
+<td>4. Como usuario no deseo leer toda la información de la pagina ya que es muy tedioso</td>
+<td>
+* Se buscaría una solución con el grupo y quedar en un acuerdo  
+
+* Teniendo una idea de la solución o la solución concreta, se podría grabar un vídeo en el cual se explique detalladamente la información que se encuentra en la pagina.
+
+* Se procedería a ingresar el vídeo en la pagina para que el usuario interactue con la información de una forma mucho mas cómoda
+</td>
+</tr>
 </table>
