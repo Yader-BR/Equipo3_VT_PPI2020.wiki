@@ -43,13 +43,55 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 <table>
 <tr>
   <td>Visión</td>
-   <td>Alcance</td>
-    <td>Solución</td>
+ 
+</tr>
+<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
+
+<tr>
+<td>Interesados</td>
+<td>Necesidades</td>
+<td>Características</td>
+<td>Beneficios</td>
 </tr>
 <tr>
-<td>Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
-<td>El alcance que le planteamos a nuestro proyecto es claro es, generar confianza y poder crear conciencia, poder generar cambios en la sociedad en la cual es muy recurrente ver u oír estos casos, hay que recordad que el desafió es grande y duro pero la ambición de nuevos cambios en la  sociedad es mucha ya que hay que saber que nosotros somos el futuro de una nueva sociedad  </td>
-<td>la solución aun se le esta planteando, pero ya tenemos las ideas claras de como queremos que sea nuestra pagina web, que llevara en si y como se puede manejar, también se ha tenido en cuenta la facilidad de acceso y que información llevara para aquellas personas interesadas en la información  </td>
+<td>
+1. Familias:Usuarios interesados en mejorar su convivencia y su ambiente familiar
+
+2. Psicólogos: Profesionales los cuales están muy involucrados en estos casos ya que las personas habitualmente recurren a ella cuando se sienten mal por una situación emocional o psicológica 
+
+3. La policía: Se incluye a la policía ya que son las personas que velan por la seguridad de las personas y es muy frecuente que estén obligados a interarticular con esos casos de violencia intrafamiliar o riñas familiarizares al rededor del país, ciudad, municipio o pueblo. 
+</td>
+
+<td>
+1.Mejorar la forma de convivir de muchas familias, las cuales no están pasando o viviendo una buena convivencia 
+
+2.Crear conciencia en muchas personad que utilicen la pagina y mejorar la forma de pensar de aquellas personas 
+
+3.Generar confianza en muchas personas para que de esta forma se pueda generar un buen ambiente familiar 
+
+4.Poder generar un descenso en los casos de violencia intrafamiliar
+
+5.Poder ser un apoyo para aquellas personas que están pasando por una mala convivencia familia y de esta forma ser o crear un cambio para las futuras generaciones    
+</td>
+<td>
+1.La pagina web sera de fácil acceso
+
+
+2.Dar ideas o recomendaciones para los usuarios, para que pueda generar un mejor ambiente familiar 
+
+3.Para ingresar a la pagina no sera necesario ser mayor de edad o cumplir una edad requerida para adquirir estos beneficios 
+</td>
+<td>
+1.Se tiene pensado ser un gran apoyo para aquellas personas que sientan que su ambiente familiar no es el correcto 
+
+2.No sera necesario ser mayor de edad para utilizar la pagina 
+
+3. Tendrá un fácil manejo y no sera difícil de comprender la información 
+
+
+4. Se podrá ingresar a la pagina desde cualquier dispositivo 
+</td>
+</tr>
 </table>
 
 
