@@ -15,4 +15,14 @@ En una encuesta echa por mis compañeros yo a personas cercanas, se evidenciaron
 * Poner las paginas elegidas en nuestra plataforma para que de esta forma el usuario pueda interactuar con ellas 
 </td>
 </tr>
+<tr>
+<td>2. Como usuario, desearía ver o comprobar si los consejos e ideas son efectivos</td>
+<td> 
+* Se buscaría una respuesta rápida y efectiva 
+
+* En cuanto se llegue a una decisión clara, empezaría el proceso del desarrollo 
+
+* Se podría incluir vídeos los cuales tengan como fin el mismo objetivo que se quiere con esta pagina el mejoramiento de la convivencia familiar 
+</td>
+</tr>
 </table>
