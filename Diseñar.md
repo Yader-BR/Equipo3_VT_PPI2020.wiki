@@ -6,6 +6,10 @@ En las siguientes imágenes se presentara el prototipo de baja fidelidad que se 
 En una encuesta echa por mis compañeros yo a personas cercanas, se evidenciaron varias preguntas y de esta forma las historias de ususarios en las cuales se encuentran:  
 <table>
 <tr>
+<td>Historia de Usuarios </td>
+<td>Solución</td>
+</tr>
+<tr>
 <td>1. Como usuario, desearía ver o tener la probabilidad de interactuar con otras paginas con la misma metodología </td>
 <td>
 * Se haría una búsqueda de estas otras paginas
@@ -43,6 +47,16 @@ En una encuesta echa por mis compañeros yo a personas cercanas, se evidenciaron
 * Teniendo una idea de la solución o la solución concreta, se podría grabar un vídeo en el cual se explique detalladamente la información que se encuentra en la pagina.
 
 * Se procedería a ingresar el vídeo en la pagina para que el usuario interactue con la información de una forma mucho mas cómoda
+</td>
+</tr>
+<tr>
+<td>5. Como usuario no comprendo la información de la pagina ¿A que otro método podría recurrir?</td>
+<td>
+* Se haría una búsqueda para solucionar el problema o necesidad del usuario 
+
+* Después de encontrar o desarrollar la solución se incluiría en la pagina 
+
+* De esta forma el usuario podría interactuar con el recurso que se le otorga a su necesidad 
 </td>
 </tr>
 </table>
