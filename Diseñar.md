@@ -25,4 +25,14 @@ En una encuesta echa por mis compañeros yo a personas cercanas, se evidenciaron
 * Se podría incluir vídeos los cuales tengan como fin el mismo objetivo que se quiere con esta pagina el mejoramiento de la convivencia familiar 
 </td>
 </tr>
+<tr>
+<td>3. En caso de que la información no me ayude en nada ¿A que otra pagina podría recurrir?</td>
+<td>
+* Como desarrollador y diseñador  se podría tomar en cuenta otra pagina, la cual tenga una metodología muy parecía o incluso superior 
+
+* Se haría una revisión de la pagina para comprobar que la pagina es viable y pueda ayudar al usuario 
+
+* Después de verificar que la pagina sera de ayuda, se incluiría en la pagina realizada por nosotros para que de esta forma el usuario pueda interactuar con ella 
+</td>
+</tr>
 </table>
