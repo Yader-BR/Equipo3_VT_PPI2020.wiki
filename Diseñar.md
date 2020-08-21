@@ -68,7 +68,6 @@ la cual me podría ayudar en mi situación </td>
 <td>Se le facilitara al usuario la comprensión de  la información </td>
 </tr>
 <tr>
-<td>5. Como usuario de la pagina</td>
 
 </tr>
 
