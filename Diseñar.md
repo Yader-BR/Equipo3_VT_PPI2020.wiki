@@ -134,3 +134,50 @@ la cual me podría ayudar en mi situación </td>
 
 3. **¿Como evitar pasar por alto las funcionalidades del sistema en la etapa de prototipado?**
 * Estar atento a la documentación y a lo que el usuario requiere, eliminar cosas que no tengan funcionalidad en la pagina, por eso hay que tener muy claro un proceso de documentación para evitar errores en los prototipos y fuera de eso en la pagina final  
+
+# Validación con 5 usuarios
+
+<table>
+<tr>
+<td>Nombre de usuario</td>
+<td>Cargo</td>
+<td>Firma</td>
+<td>¿Porqué es importante y útil la idea del proyecto</td>
+<td>¿Cual es su publico objetivo?</td>
+</tr>
+<tr>
+<td>1. Stiven León Gonsalez </td>
+<td>Conductor y padre de familia</td>
+<td>Stiven G</td>
+<td>En mi opinión la idea de hacer una pagina en la cual se le de apoyo a aquellas personas que pasan por una mala convivencia es muy agradable, me gusta la idea ya que son muchas las personas las cuales están pasando por eso en silencio y esta idea es darle un apoyo para que entiendan que la vida no se basa en rendirse si no en salir adelante sin importar que</td>
+<td>Pienso que se podría utilizar mucho en las instituciones donde se ve muy reflejado estos casos</td>
+</tr>
+<tr>
+<td>2. Luis Eduardo Arias</td>
+<td>Ingeniero ambiental y padre de familia</td>
+<td>Luis Arias</td>
+<td>Creo que la idea no es mala, solo que hay que tener en cuenta que el cambio no siempre inicia por unas palabras, muchas veces hay que poner ejemplos o ver los hechos para que se pueda generar un cambio valido.Aunque no le quito los créditos a estos jóvenes que quieren mejorar el futuro de muchos </td>
+<td>Creo que la pagina podría ser para toda aquella persona que quiera obtener la información y en mi caso en las instituciones podría hacer algo ludico y de fácil comprensión</td>
+</tr>
+<tr>
+<td>3. Tatiana Guzmán Martines</td>
+<td>Recepcionista en la empresa cine Colombia y hermana menor</td>
+<td>Tatiana GM</td>
+<td>La verdad la idea me encanta, me gusta que los jóvenes de hoy en día piensen es si mismos pero, a la ves piensen que las otras personas, que deseen de corazón poder generar un cambio en la forma de pensar de muchas personas y la idea de ser una poyo para aquellas personas me encanto  </td>
+<td>La idea de ser una pagina de fácil acceso es muy buena, ademas utilizarla en el colegio es buena idea pero, seria mejor que en el colegio sea algo mas ludico o practico </td>
+</tr>
+<tr>
+<td>4. Heiler Dahian Quintero Betancur </td>
+<td>Estudiante y hermano mayor</td>
+<td>Heiler Betancur</td>
+<td>Yo creo que la idea no esta nada mal, solo falta unos retoques, aunque es claro que la vida no va a cambiar de un día para otro con una pagina pero la vida es de lucharla y si hace algo de corazón y con ganas se podría generar un gran movimiento que podría llevar a algo bueno  </td>
+<td>Como estudiante creo que se podría como comprender mas la información o el mensaje que se quiere dar de forma ludica o de palabra y la pagina que sea un medio mayor para las personas de afuera </td>
+</tr>
+<tr>
+<td>5. Lennyn Dubyan Arias Betancur</td>
+<td>Estudiante y hermano menor</td>
+<td>Lennyn A.B</td>
+<td>La idea es muy buena ya que hay muchos hogares los cuales tienen aquella dificultad en la convivencia y como hermano e hijo menos es difícil ver las discusiones en una casa, es buena ponerse en los zapatos de otros y querer ayudar por medios que cada ves son mas accesibles </td>
+<td>Creo que el manejo de esta plataforma en una institución podría ser necesaria ya que de esta forma se podría ayudar a los estudiantes a salir de una situación como esa y seria una alarma para hacerle un seguimiento a aquel estudiante que presente esta situación en su hogar </td>
+</tr>
+</table>
