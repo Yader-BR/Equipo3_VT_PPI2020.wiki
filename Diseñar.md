@@ -72,3 +72,65 @@ la cual me podría ayudar en mi situación </td>
 </tr>
 
 </table>
+
+# Mapa de Historia de usuarios 
+
+
+
+
+# Cuadro de Objetos 
+<table>
+<tr>
+<td>Acciones</td>
+<td>Objeto</td>
+<td>Contenido</td>
+<td>Metadatos</td>
+<td>Objeto Relacionado</td>
+</tr>
+<tr>
+<td>Crear,edita,ver,Eliminar</td>
+<td>Cuenta</td>
+<td>Información de cuentas </td>
+<td>Usuario y contraseña</td>
+<td>Sugerencias dirigidas</td>
+</tr>
+<tr>
+<td>Publicar, Registrar, Editar</td>
+<td>Guía</td>
+<td>Información</td>
+<td>Fecha de inicio </td>
+<td>Usuario registrado </td>
+</tr>
+<tr>
+<td>Ver, Publicar, Descargar</td>
+<td>Vídeos y relatos</td>
+<td>Tipos de convivencia</td>
+<td>Fecha de publicación </td>
+<td>Usuarios generales </td>
+</tr>
+<tr>
+<td>Ver y publicar</td>
+<td>Barra informativa</td>
+<td>Formas de tratos en familias</td>
+<td>Fecha de publicación</td>
+<td>Usuarios generales</td>
+</tr>
+<tr>
+<td>Ver</td>
+<td>Guía de navegación </td>
+<td>Uso de la pagina</td>
+<td>Vídeo</td>
+<td>Usuario registrado </td>
+</tr>
+</table>
+
+#  Flujo de tareas 
+
+1. **Desea hacer cambios en su prototipo de baja o media fidelidad** 
+* De pronto algunos cambios, en las ideas de nuestros aplicativo como el logo y quizás añadir otro medio didáctico
+
+2. **¿Porqué crees que se deben identificar estos elementos antes de modificar?**  
+* Porque son sumamente importantes y necesarios  ya que si no se tiene claro lo que se va a modificar no se puede hacer nada, todo es una base para lograr lo que se desea y para llegar a lograr lo deseado se tiene que ver de diferentes puntos de vista para de esta forma lograr un aplicativo funcional para el usuarios
+
+3. **¿Como evitar pasar por alto las funcionalidades del sistema en la etapa de prototipado?**
+* Estar atento a la documentación y a lo que el usuario requiere, eliminar cosas que no tengan funcionalidad en la pagina, por eso hay que tener muy claro un proceso de documentación para evitar errores en los prototipos y fuera de eso en la pagina final  
