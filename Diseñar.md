@@ -73,7 +73,7 @@ la cual me podría ayudar en mi situación </td>
 
 </table>
 
-# Mapa de Historia de usuarios 
+
 
 
 
