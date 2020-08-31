@@ -1,12 +1,10 @@
 CEF
 
-CEF "Convivencia en familia" es un proyecto el cual tendrá como fin crear conciencia en muchas personas las cuales ven la vida de una forma muy distinta. En ella se encontraran Ideas,Consejos y motivaciones las cuales ayudaran a las personas que están  cruzando por una mala convivencia familiar, esta buscara los recursos necesarios para crear un nuevo y mejor ambiente familiar y de esta forma se podrá crear confianza en si misma.
-
-Se tomo esta idea para el proyecto, ya que en los últimos años se están presentando muchas quejas de riñas entre familias, abuso de menores, conflicto intrafamiliar y maltrato infantil y teniendo en cuanta la nueva cuarentena obligatoria decretada  por el presidente de la república se observo muchos mas casos de esta, ya que al estar obligados al estar juntos se dificulta la convivencia de algunas familias.
-
+CEF "Convivencia en familia" es un proyecto que tiene como finalidad promover relaciones familiares sanas, a través de ideas, consejos y normas que ayudaran en la convivencia en el hogar.
+La convivencia en familia no solo es un factor de bienestar para las personas, sino la base desde la que se construye la ciudadanía, el capital social y el futuro de nuestro país. Cuando las relaciones interpersonales se encuentran deterioradas, se genera el fenómeno de la violencia, de ahí la importancia de realizar esta aplicación, ya que facilitara el desarrollo de competencias, habilidades y valores en la construcción de una cultura de paz. 
 Recuerda que "El cambio inicia por tu actitud" 
 
 ## Autores 
 1. Yader Adrian Betancur Rúa 
 1. Valeria Castaño Laverde
-1. Yhojan Marin
+1. Karen Yuleisy Castaño Suarez 
