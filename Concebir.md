@@ -1,15 +1,15 @@
 # Titulo del Proyecto 
 
-El titulo que se le otorga la proyecto es **_CEF_** que viene siendo Convivencia En Familia, se pensó en este nombre ya que el proyecto va guiado de esto, se abreviaron las silabas ya que hay que pensar en ser diferentes a los demás y empezar a generar cambios. 
+**CEF**(Convivencia en familia)
 
 # Diagrama de espina de pescado 
 ![](https://i.picasion.com/pic90/438dcce56b067096ee132c6eeaf69a4a.gif)
 
 # Declaración de la situación del problema 
 
-Dado este aislamiento obligatorio se vienen presentando muchas situaciones de maltrato verbal entre las familias, incluso en algunos casos se han presentado maltrato físico, entre otros como: Violencia intrafamiliar,abuso sexual, riñas o peleas y maltrato infantil. Presentando en las familias mala convivencia, esta se viene viendo desde hace mucho tiempo pero este aislamiento a demostrado que estas situaciones se presentan con mucha mas frecuencia. Un estudio resiente hecho por Medicina Legal en el país, indico que en el primer trimestre de este año se han denunciado una cantidad de casos de violencia de **15.440**.
+Como ya se había mencionado anteriormente, las cifras de violencia intrafamiliar han aumentado significativamente durante la cuarentena obligatoria, según estadísticas de la Policía Metropolitana del Valle de Aburra en marzo y abril de 2019, los casos confirmados fueron 2,931, y en ese periodo del 2020, se llego a 4.974 casos en la ciudad.En total, el aumento entre 2019 y 2020 fue de 2,016 casos y donde las principales victimas son mujeres y menores de edad. (Por: REDACCIÓN EL TIEMPO 24 de mayo 2020, 07:02 a. m.) 
 
-En la  investigación realizada por el equipo se encontró que la violencia entre parejas es la mayor fuente de agresiones en el país ya que aumento en el trimestre de este año un **0.4%** y se reportan `_36_` casos mas que el año anterior, también se encontró que en lo que va del año van _`1.574`_ menores de edad que han sido victimas de la violencia intrafamiliar y en los adultos se encontró una cifra de `_493_` casos, un poco menos que el año anterior, para ser mas exactos `_19_` casos menos.
+En la investigación realizada se encontró que la violencia entre las parejas es la mayor fuente de agresiones en el país ya que aumento en el trimestre de este año un 0,4%  y se reportan 36 casos mas que el año anterior, también se encontró que en lo que va del año van 1,574 menores de edad que han sido victimas de la violencia intrafamiliar y en los adultos se encontró una cifra de 493 casos, un poco menos que el año anterior    
 
 
 
@@ -45,7 +45,7 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
   <td colspan=4>Visión</td>
  
 </tr>
-<td colspan=4> Se tiene como visión crear conciencia en aquellas personas las cuales ven la vida desde un punto de vista muy diferente a los demás, también se tiene pensado poder ser un apoyo para esas personas que sufren de maltrato verbal, físico o psicológico para que de esta forma se puede generar confianza en si misma y puede salir de aquellos maltratos.Es una pagina web dirigida para las familias las cuales están cruzando una mala convivencia familiar  </td>
+<td colspan=4> Es un proyecto dirigido para las familias las cuales tiene  dificultades en la convivencia, el nombre que se le otorgo a este proyecto es "Convivencia en familia", es una pagina web de fácil navegabilidad la cual contendrá consejos, tips, ideas y varias observaciones para aquellas personas interesadas en tener una mejor convivencia en su hogar y evitar que ciertas situaciones se salgan de control, con este proyecto se pretende generar conciencia par que la convivencia mejore cada vez más, recuerda "El cambio inicia por tu actitud"    </td>
 
 <tr>
 <td>Interesados</td>
@@ -60,19 +60,16 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 
 2. Psicólogos: Profesionales los cuales están muy involucrados en estos casos ya que las personas habitualmente recurren a ella cuando se sienten mal por una situación emocional o psicológica 
 
-3. La policía: Se incluye a la policía ya que son las personas que velan por la seguridad de las personas y es muy frecuente que estén obligados a interarticular con esos casos de violencia intrafamiliar o riñas familiarizares al rededor del país, ciudad, municipio o pueblo. 
+3. La policía Nacional: Velan por la seguridad de las personas y son los llamados a mediar cuando se presentan casos de violencia intrafamiliar  
 </td>
 
 <td>
-1.Mejorar la forma de convivir de muchas familias, las cuales no están pasando o viviendo una buena convivencia 
+1.Mejorar la forma de convivir de muchas familias 
 
-2.Crear conciencia en muchas personad que utilicen la pagina y mejorar la forma de pensar de aquellas personas 
+2.Generar hábitos de convivencia para que de esta forma se puede generar un buen ambiente familiar 
 
-3.Generar confianza en muchas personas para que de esta forma se pueda generar un buen ambiente familiar 
-
-4.Poder generar un descenso en los casos de violencia intrafamiliar
-
-5.Poder ser un apoyo para aquellas personas que están pasando por una mala convivencia familia y de esta forma ser o crear un cambio para las futuras generaciones    
+3.Poder generar un descenso en los casos de violencia intrafamiliar
+    
 </td>
 <td>
 1.La pagina web sera de fácil acceso
@@ -80,17 +77,17 @@ En una charla que tuve con mis compañeros de grupo, encontramos cuales son las 
 
 2.Dar ideas o recomendaciones para los usuarios, para que pueda generar un mejor ambiente familiar 
 
-3.Para ingresar a la pagina no sera necesario ser mayor de edad o cumplir una edad requerida para adquirir estos beneficios 
+3.Para ingresar a la pagina no sera necesario ser mayor de edad o cumplir una edad específica 
 </td>
 <td>
-1.Se tiene pensado ser un gran apoyo para aquellas personas que sientan que su ambiente familiar no es el correcto 
+1.No sera necesario ser mayor de edad para utilizar la pagina 
 
 
-2.No sera necesario ser mayor de edad para utilizar la pagina 
+2. Tendrá un fácil manejo y la información sera útil y clara  
 
-3. Tendrá un fácil manejo y no sera difícil de comprender la información 
+3. Se podrá ingresar a la pagina desde cualquier dispositivo 
 
-4. Se podrá ingresar a la pagina desde cualquier dispositivo 
+4. Servira de apoyo a personas que estan pasando por una mala convivencia con sus familias y de esta forma impactar positiva mente las futuras generaciones 
 </td>
 </tr>
 </table>
