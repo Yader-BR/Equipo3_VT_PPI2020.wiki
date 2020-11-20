@@ -4,3 +4,6 @@
 
 ![](https://i.picasion.com/pic90/ef024184fb26ab91720f509e26d67a60.gif)
 ![](https://i.picasion.com/pic90/b18fcdbfe9b04b801a3f73f5f54dcb20.gif)
+
+# Modelo Relacional 
+![](https://i.picasion.com/pic90/2b73cc4b5cbb19c32aa49f0c11881e83.gif)
