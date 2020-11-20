@@ -14,7 +14,8 @@ En las siguientes imágenes se presentara el prototipo de baja fidelidad que se 
 
 ![](https://i.picasion.com/pic90/90e4a4c0a8d11dfa3d0437c4e5e38de9.gif)
 
-
+# Prototipo de alta Fidelidad 
+https://marvelapp.com/12f5d759
  
 
 # Historia de usuarios 
